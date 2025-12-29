@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy
+celery
+redis
+python-multipart
+pytesseract
+pdf2image
+pydantic
+pydantic-settings
+requests
+jinja2
+python-jose[cryptography]
+passlib[bcrypt]
